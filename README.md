@@ -1,18 +1,18 @@
 # Hi, I'm Alexandre 👋
 
-**Founder of BuildInside — your idea, built inside.**
-I design and build **custom apps with AI**, from the first prototype to a working product.
+**3D & AI trainer, and builder of computer vision tools.**
+I teach real-time 3D and AI, and I build projects around detection, video analysis and AI-assisted tools.
 
 📍 Lyon, France · 🇫🇷 Français / 🇬🇧 English
 
-*Français : je crée des applications sur mesure avec l'IA, du prototype au produit fini.*
+*Français : je forme à la 3D temps réel et à l'IA, et je développe des outils de vision par ordinateur.*
 
 ---
 
 ## What I do
 
-- **Custom apps built with AI** — web apps, desktop tools, automation, computer vision
 - **Training** — real-time 3D and AI, through [AM Consulting](https://amconsulting-formation.com) and as a lecturer at Ynov Lyon
+- **Computer vision & AI projects** — detection, tracking, video and audio analysis, open on GitHub
 - **3D & games** — co-founder of FlyingBird Studio (*Flying Drone*, built with Unreal Engine)
 
 ## Selected projects
@@ -38,5 +38,3 @@ I design and build **custom apps with AI**, from the first prototype to a workin
 - 🎨 3D portfolio: [ArtStation](https://www.artstation.com/alexandre196)
 - 🏫 Training: [amconsulting-formation.com](https://amconsulting-formation.com) (contact via the form on the site)
 - 𝕏 [@alexandre196](https://x.com/alexandre196)
-
-> **Got an app idea?** Tell me what you need, and let's build it.
